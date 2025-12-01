@@ -1,0 +1,8 @@
+---
+- name: ilovevim
+  hosts: linux
+  tasks:
+    -name: ensure vim is on system
+     apt:
+       name: vim
+       state: latest
